@@ -10,7 +10,7 @@ load_dotenv()
 
 
 def get_engine():
-    # "postgresql+psycopg" - SQLAlchemy працює з PostgreSQL через той самий драйвер psycopg 3, що й у РГР
+
     url = URL.create(
         "postgresql+psycopg",
         host=os.getenv("DB_HOST", "localhost"),
